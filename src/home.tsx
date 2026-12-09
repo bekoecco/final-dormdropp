@@ -9,7 +9,7 @@ function HeroArt() {
     return <div className="hero-art">
         <HeroScene />
         <div className="hp-card hp-float hp-qc" aria-hidden="true"><Icon name="shield" size={18} /><div><b>Quality check passed</b><small>Matches photos and listing</small></div></div>
-        <div className="hp-card hp-float hp-pay" aria-hidden="true"><Icon name="wallet" size={18} /><div><b>Seller payout $85</b><small>Released on delivery</small></div></div>
+        <div className="hp-card hp-float hp-pay" aria-hidden="true"><Icon name="wallet" size={18} /><div><b>Seller payout $75</b><small>Released on delivery</small></div></div>
     </div>;
 }
 
@@ -43,7 +43,7 @@ export function Home() {
                 <ul className="hero-points">
                     <li><Icon name="shield" size={16} />Every piece quality-checked</li>
                     <li><Icon name="truck" size={16} />Pickup and delivery included</li>
-                    <li><Icon name="tag" size={16} />Up to 60% under retail</li>
+                    <li><Icon name="tag" size={16} />Less than buying new</li>
                 </ul>
             </div>
             <HeroArt />
